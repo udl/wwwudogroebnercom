@@ -10,7 +10,7 @@ title: "Container fünf"
 
 {{< flex-column >}}
 > <br />
-> Der erste Teil der Solomon-Boldt-Reihe <b>Container fünf</b> erscheint im Dezember 2026.
+> Der erste Teil der Solomon-Boldt-Reihe <b>Container fünf</b> ist am 1. Dezember 2026 erschienen.
 > <br />
 > <br />
 > <br />
@@ -29,4 +29,17 @@ Zwischen schweigsamen Influencern, undurchsichtigen Geschäftsleuten und alten G
 
 ### Verfügbarkeit
 
-Das Buch wird bald bestellbar sein.
+Das Buch ist sowohl im stationären Handel als auch im Internet
+verfügbar:
+{{< flex buy >}}
+
+{{< flex-column >}}
+Taschenbuch
+
+* [buch7.de](https://www.buch7.de/produkt/container-fuenf-udo-groebner/1067484422?ean=9783605083968)
+* [amazon](https://www.amazon.de/dp/360508396X)
+* [Thalia.de](https://www.thalia.de/shop/home/artikeldetails/A1082896890)
+
+{{< /flex-column >}}
+
+{{< /flex >}}
