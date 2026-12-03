@@ -10,7 +10,13 @@ title: "Container fünf"
 
 {{< flex-column >}}
 > <br />
-> Der erste Teil der Solomon-Boldt-Reihe <b>Container fünf</b> ist am 1. Dezember 2026 erschienen.
+> <b>Ein Hafen. Ein Container. Eine Lüge zu viel.</b>
+> <br />
+> <br />
+> Solomon Boldt wollte den Docks von Porto für immer den Rücken kehren. Doch ein seltsames Treffen, eine hartnäckige Journalistin und eine Schmuggelgeschichte lassen ihn nicht los.
+> <br />
+> <br />
+> Der Auftakt der Solomon-Boldt-Reihe – seit 1. Dezember 2026 im Buchhandel.
 > <br />
 > <br />
 > <br />
