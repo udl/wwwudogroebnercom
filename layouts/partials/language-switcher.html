@@ -1,0 +1,7 @@
+{{ if .IsTranslated }}
+<div class="language-switcher">
+  {{ range .Translations }}
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.Label }}</a>
+  {{ end }}
+</div>
+{{ end }}

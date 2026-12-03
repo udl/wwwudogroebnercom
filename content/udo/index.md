@@ -5,12 +5,12 @@ title: "Udo Gröbner"
 {{< flex >}}
 
 {{< flex-column >}}
-  {{< figure src="udi_color_small.jpg" alt="Udo Gröbner" >}}
+  {{< figure src="autor_foto_2026.jpg" alt="Udo Gröbner" >}}
 
 {{< /flex-column >}}
 
 {{< flex-column >}}
-Udo Gröbner, geboren 1981, wuchs im Bayerischen Wald auf und schrieb seine ersten Kurzgeschichten im Alter von acht Jahren. Nach ersten Gehversuchen im Journalismus entschied er sich letztlich für das Studium der Informatik. Mit der 2018 erschienenen Erzählung "Waldwellenreiten" erfüllte er sich den Traum, einen längeren belletristischen Text zu veröffentlichen.
+Udo Gröbner, 1981 im Bayerischen Wald geboren, schrieb schon mit acht Jahren seine ersten Geschichten. Nach Journalismus und Informatikstudium debütierte er 2018 mit *waldwellenreiten*. 2026 startete mit *Container fünf* seine Solomon-Boldt-Reihe: ein Soft-Thriller, der die Docks von Porto zum Schauplatz eines gefährlichen Spiels macht.
 {{< /flex-column >}}
 
 {{< /flex >}}

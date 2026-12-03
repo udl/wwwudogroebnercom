@@ -3,3 +3,19 @@
   max-width: 220px;
   height: auto;
 }
+
+.language-switcher {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-align: center;
+  opacity: 0.8;
+}
+
+.language-switcher a {
+  border-bottom: none;
+}
+
+.language-switcher a:hover {
+  text-decoration: underline;
+}

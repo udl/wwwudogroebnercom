@@ -1,9 +1,11 @@
-baseurl                 = "/"               # Your domain name. Must end with "/"
+baseurl                 = "https://www.udogroebner.com/"
 locale                  = "de-de"
 title                   = "Udo Gröbner"
 theme                   = "sam"
 googleAnalytics         = false #"UA-122605529-1"             # Tracking code, eg. "UA-111111111-1"
 publishDir              = "docs"
+defaultContentLanguage = "de"
+defaultContentLanguageInSubdir = false
 
 [params]
     dateform            = "Mon 02 Jan 2006"
@@ -47,3 +49,31 @@ publishDir              = "docs"
       unsafe = true
   [markup.highlight]
     style = "monokai"
+
+[languages]
+  [languages.de]
+    label = "Deutsch"
+    locale = "de-DE"
+    weight = 1
+  [languages.en]
+    label = "English"
+    locale = "en-US"
+    weight = 2
+    [languages.en.params]
+      description = "Website of Udo Gröbner"
+      homepage = "home"
+      [[languages.en.params.mainMenu]]
+        link = "/en/buch/"
+        text = "books"
+      [[languages.en.params.mainMenu]]
+        link = "/en/gallery/"
+        text = "photos"
+      [[languages.en.params.mainMenu]]
+        link = "/en/udo/"
+        text = "udo gröbner?"
+      [[languages.en.params.mainMenu]]
+        link = "https://subscribe.minutemailer.com/DK06dWkj"
+        text = "newsletter"
+      [[languages.en.params.mainMenu]]
+        link = "/en/impressum/"
+        text = "imprint"
