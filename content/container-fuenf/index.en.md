@@ -17,7 +17,7 @@ slug: "container-five"
 > Solomon Boldt wanted to leave the docks of Porto behind for good. But a strange meeting, a persistent journalist and a smuggling story will not let him go.
 > <br />
 > <br />
-> The first Solomon Boldt novel – the English edition is coming soon.
+> The first Solomon Boldt novel – now available in English.
 > <br />
 > <br />
 > <br />
@@ -36,9 +36,26 @@ Among taciturn influencers, opaque businesspeople and old secrets, a game begins
 
 ### Availability
 
-The English edition is coming soon. Want to know when it's out? [Sign up for the newsletter](https://subscribe.minutemailer.com/DK06dWkj).
+The English edition is available now:
+{{< flex buy >}}
 
-The German edition is available now:
+{{< flex-column >}}
+Paperback
+
+* [amazon](https://www.amazon.com/dp/B0HTVG2KGJ)
+
+{{< /flex-column >}}
+
+{{< flex-column >}}
+Kindle
+
+* [amazon](https://www.amazon.com/dp/B0HTKD38N9)
+
+{{< /flex-column >}}
+
+{{< /flex >}}
+
+The German edition is also available:
 {{< flex buy >}}
 
 {{< flex-column >}}
