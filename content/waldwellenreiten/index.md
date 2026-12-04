@@ -88,14 +88,14 @@ Audiobook
 
 ### Soundtrack
 
-Der Soundtrack zum Buch ist als Playlist bei spotify verfügbar.
+Der Soundtrack zum Buch ist als Playlist bei TIDAL verfügbar.
 Es handelt sich dabei um eine Liste von Songs, die entweder im Buch vorkommen (wenige)
 oder die bei der Entstehung des Buches gehört wurden (viele).
-Zu hören entweder über diesen [Link](https://open.spotify.com/user/1122799190/playlist/3LZihrwbwWpPZDhxwwBzKn?si=Ed40ywx9QSKNKnvHWeF9OQ)
+Zu hören entweder über diesen [Link](https://tidal.com/playlist/a4aeb5eb-6b5a-45b9-8e99-24dccd182a22)
 oder über den eingebetteten Player:
 
 
-{{< spotify-playlist "3LZihrwbwWpPZDhxwwBzKn" >}}
+{{< tidal-playlist "a4aeb5eb-6b5a-45b9-8e99-24dccd182a22" >}}
 
 
-(Falls der Spotify Player nicht angezeigt wird, prüfe deinen AdBlocker)
+(Falls der TIDAL Player nicht angezeigt wird, prüfe deinen AdBlocker)

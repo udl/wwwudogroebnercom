@@ -90,14 +90,14 @@ Audiobook
 
 ### Soundtrack
 
-The soundtrack to the book is available as a Spotify playlist.
+The soundtrack to the book is available as a TIDAL playlist.
 It contains songs that appear in the book (a few) and songs that were
 listened to while writing it (many).
-Listen via this [link](https://open.spotify.com/user/1122799190/playlist/3LZihrwbwWpPZDhxwwBzKn?si=Ed40ywx9QSKNKnvHWeF9OQ)
+Listen via this [link](https://tidal.com/playlist/a4aeb5eb-6b5a-45b9-8e99-24dccd182a22)
 or using the embedded player:
 
 
-{{< spotify-playlist "3LZihrwbwWpPZDhxwwBzKn" >}}
+{{< tidal-playlist "a4aeb5eb-6b5a-45b9-8e99-24dccd182a22" >}}
 
 
-(If the Spotify player does not appear, check your ad blocker)
+(If the TIDAL player does not appear, check your ad blocker)

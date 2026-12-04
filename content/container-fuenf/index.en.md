@@ -54,10 +54,10 @@ German paperback
 
 ### Soundtrack
 
-The soundtrack to the book is available as a Spotify playlist.
-Listen via this [link](https://open.spotify.com/playlist/7DVDWtlFxnGCLFtkyOUBG3)
+The soundtrack to the book is available as a TIDAL playlist.
+Listen via this [link](https://tidal.com/playlist/effab3b0-7564-4dd9-8def-747f5a6750c7)
 or using the embedded player:
 
-{{< spotify-playlist "7DVDWtlFxnGCLFtkyOUBG3" >}}
+{{< tidal-playlist "effab3b0-7564-4dd9-8def-747f5a6750c7" >}}
 
-(If the Spotify player does not appear, check your ad blocker)
+(If the TIDAL player does not appear, check your ad blocker)
