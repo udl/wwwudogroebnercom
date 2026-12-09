@@ -31,7 +31,7 @@ defaultContentLanguageInSubdir = false
 
 [[params.mainMenu]]
     link = "/udo"
-    text = "udo gröbner?"
+    text = "biografie"
 
 [[params.mainMenu]]
     link = "https://subscribe.minutemailer.com/DK06dWkj"
@@ -70,7 +70,7 @@ defaultContentLanguageInSubdir = false
         text = "photos"
       [[languages.en.params.mainMenu]]
         link = "/en/udo/"
-        text = "udo gröbner?"
+        text = "biography"
       [[languages.en.params.mainMenu]]
         link = "https://subscribe.minutemailer.com/DK06dWkj"
         text = "newsletter"
