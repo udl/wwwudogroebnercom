@@ -4,7 +4,7 @@ title: "Books"
 
 If you'd like occasional news about events or new books, just sign up for the **newsletter**:
 
-<form action="https://subscribe.minutemailer.com/DK06dWkj" method="post">
+<form action="https://subscribe.minutemailer.com/mkMzNWpE" method="post">
 <input type="text" name="name" placeholder="Your name" style="padding: 15px" />
 <input type="email" name="email" placeholder="Your email address" style="padding: 15px" />
 <button type="submit">Subscribe</button>
