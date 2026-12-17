@@ -19,3 +19,16 @@
 .language-switcher a:hover {
   text-decoration: underline;
 }
+
+/* Content only available to screen readers, e.g. transcripts of image text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: normal;
+  border: 0;
+}

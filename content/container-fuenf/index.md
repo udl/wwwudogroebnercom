@@ -68,6 +68,10 @@ Der Artikel als Scan:
 
 {{< figure src="pnp_interview.jpeg" alt="Zeitungsartikel der Passauer Neuen Presse: Interview mit Udo Gröbner zu Container fünf" >}}
 
+<div class="sr-only" lang="de">
+
+Transkript des Interviews:
+
 **Sie haben gerade Ihren zweiten Roman *Container fünf* veröffentlicht. Worum geht es in dem Buch?**
 Die Handlung spielt in Porto. Es geht um den Gelegenheitsjobber Solomon Boldt, der eigentlich vom Hafen wegkommen will. Aber dann wird sein bester Freund in eine Schmuggelgeschichte gezogen, und der Protagonist will ihm aus der Sache raushelfen.
 
@@ -91,3 +95,5 @@ Tatsächlich würde ich aus der Figur Solomon Boldt gerne eine Reihe machen. Ich
 
 **Wird es Solomon Boldt auch irgendwann nach Passau verschlagen?**
 Das ist sehr gut möglich!
+
+</div>
