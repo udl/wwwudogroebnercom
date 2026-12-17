@@ -44,6 +44,14 @@ Reviews of the German edition:
 {{< /flex-column >}}
 {{< /flex >}}
 
+The *Am Sonntag* article as a scan:
+
+{{< figure src="amsonntag.jpeg" alt="Newspaper article in Am Sonntag: Surfer-Träume im „Woid“ – Passauer schreibt Buch über absurde Idee und Macht des Zufalls" >}}
+
+The *Grafenauer Anzeiger* article as a scan:
+
+{{< figure src="grafenauer_anzeiger.jpeg" alt="Newspaper article in Grafenauer Anzeiger: Übers Wellenreiten im Nationalpark – Informations- Udo Gröbner erzählt eine Geschichte aus dem Bayerwald voller Gegensätze" >}}
+
 ### Synopsis
 
 In episodic fashion, Udo Gröbner tells the story of Olympic champion Florian and innkeeper Oskar, two men with seemingly nothing in common. Everything succeeds for one, while the other struggles with his fate.

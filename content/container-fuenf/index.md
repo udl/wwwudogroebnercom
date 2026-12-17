@@ -59,3 +59,35 @@ oder über den eingebetteten Player:
 {{< tidal-playlist "effab3b0-7564-4dd9-8def-747f5a6750c7" >}}
 
 (Falls der TIDAL Player nicht angezeigt wird, prüfe deinen AdBlocker)
+
+### Interview
+
+In der Passauer Neuen Presse ist am 15. Dezember 2026 unter der Rubrik „Nachgefragt“ ein Interview zu *Container fünf* erschienen: [„Container fünf“: Passauer schreibt einen Thriller, der in Porto spielt](https://www.pnp.de/lokales/stadt-passau/container-fuenf-passauer-schreibt-einen-thriller-der-in-porto-spielt-22630439).
+
+Der Artikel als Scan:
+
+{{< figure src="pnp_interview.jpeg" alt="Zeitungsartikel der Passauer Neuen Presse: Interview mit Udo Gröbner zu Container fünf" >}}
+
+**Sie haben gerade Ihren zweiten Roman *Container fünf* veröffentlicht. Worum geht es in dem Buch?**
+Die Handlung spielt in Porto. Es geht um den Gelegenheitsjobber Solomon Boldt, der eigentlich vom Hafen wegkommen will. Aber dann wird sein bester Freund in eine Schmuggelgeschichte gezogen, und der Protagonist will ihm aus der Sache raushelfen.
+
+**Welchem Genre ordnen Sie den Roman zu?**
+Thriller. Aber die Geschichte verläuft eher unblutig, obwohl sie spannend ist. Es kommen jedenfalls keine Leichen vor.
+
+**Wie kommt es, dass Sie als Passauer die Handlung des Romans nach Portugal verlegt haben?**
+Das Land gefällt mir schon seit vielen Jahren, und aus privaten Gründen war ich im vergangenen Jahr ziemlich oft in Porto. Ich habe die Stadt kennen und lieben gelernt und dachte mir, dass das genau der richtige Ort für die Handlung wäre.
+
+**Können Sie vom Schreiben leben?**
+Schön wärs, aber nein, noch nicht (lacht). Im Hauptberuf bin ich Software-Entwickler.
+
+**Weshalb haben Sie mit dem Romanschreiben begonnen?**
+Ich wollte eigentlich schon immer Bücher schreiben. Schon in der Grundschule habe ich immer wieder kleine Geschichten geschrieben. Das macht mir einfach Spaß, auch wenn es finanziell nicht wahnsinnig lukrativ ist.
+
+**Was zeichnet Ihrer Meinung nach einen guten Unterhaltungsroman aus? Worauf legen Sie Wert?**
+Einerseits sollte die Geschichte spannend, unterhaltsam und nicht komplett vorhersehbar sein. Man muss mitfiebern können. Andererseits sollte die Handlung auch nicht zu abgedreht und komplex sein. Die Leser sollten keine Hausaufgaben machen oder Physik studieren müssen, um zu verstehen, worum es geht.
+
+**Haben Sie schon eine Idee für den nächsten Roman?**
+Tatsächlich würde ich aus der Figur Solomon Boldt gerne eine Reihe machen. Ich weiß noch nicht konkret, worum es im nächsten Buch gehen wird, aber die Idee ist, dass Solomon durch Europa zieht und an ganz verschiedenen Orten Geschichten erlebt.
+
+**Wird es Solomon Boldt auch irgendwann nach Passau verschlagen?**
+Das ist sehr gut möglich!

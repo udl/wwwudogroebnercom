@@ -41,6 +41,14 @@ title: "waldwellenreiten"
 {{< /flex-column >}}
 {{< /flex >}}
 
+Der Artikel im *Am Sonntag* als Scan:
+
+{{< figure src="amsonntag.jpeg" alt="Zeitungsartikel im Am Sonntag: Surfer-Träume im „Woid“ – Passauer schreibt Buch über absurde Idee und Macht des Zufalls" >}}
+
+Der Artikel im *Grafenauer Anzeiger* als Scan:
+
+{{< figure src="grafenauer_anzeiger.jpeg" alt="Zeitungsartikel im Grafenauer Anzeiger: Übers Wellenreiten im Nationalpark – Informations- Udo Gröbner erzählt eine Geschichte aus dem Bayerwald voller Gegensätze" >}}
+
 ### Inhalt
 
 Episodenhaft erzählt Udo Gröbner aus dem Leben von Olympiasieger Florian und Gastwirt Oskar, die so gar nichts gemeinsam haben. Dem einen gelingt alles während der andere mit seinem Schicksal hadert.
