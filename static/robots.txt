@@ -4,4 +4,7 @@ Allow: /
 # Machine-readable overview of the author and his books
 # https://www.udogroebner.com/ki/
 
+# Site map for language models
+# https://www.udogroebner.com/llms.txt
+
 Sitemap: https://www.udogroebner.com/sitemap.xml

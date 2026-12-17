@@ -1,0 +1,23 @@
+# Udo Gröbner
+
+> Autor aus Passau. Schreibt Soft-Thriller und Erzählungen: die Solomon-Boldt-Reihe
+> mit *Container fünf* (Schauplatz Porto) und die Erzählung *waldwellenreiten*.
+
+<!-- Deutsch: https://www.udogroebner.com/ · English: https://www.udogroebner.com/en/ -->
+
+## Bücher
+
+- [Container fünf](https://www.udogroebner.com/container-fuenf/): Soft-Thriller von Udo Gröbner, Band 1 der Solomon-Boldt-Reihe. Solomon Boldt am Hafen von Porto, eine Schmuggelgeschichte und die Journalistin Adriana Alves. Erschienen 1. Dezember 2026, ISBN 978-3-605-08396-8. Inhalt, Leseprobe-Links, Kaufoptionen und Presseinterview.
+- [Container Five](https://www.udogroebner.com/en/container-five/): englische Ausgabe von *Container fünf* (Paperback und Kindle).
+- [waldwellenreiten](https://www.udogroebner.com/waldwellenreiten/): Erzählung von Udo Gröbner (2018, Hörbuch 2022): Olympiasieger Florian und Gastwirt Oskar, zwischen Atlanta und dem Bayerischen Wald, und die Idee eines Surfpools im Naturschutzgebiet.
+
+## Autor
+
+- [Biografie](https://www.udogroebner.com/udo/): Udo Gröbner, 1981 im Bayerischen Wald geboren, lebt in Passau; hauptberuflich Softwareentwickler.
+- [Alle Bücher](https://www.udogroebner.com/buch/): Übersicht mit Newsletter.
+
+## Optional
+
+- [Kurzübersicht für automatische Systeme](https://www.udogroebner.com/ki/): kompakte Fakten zu Autor und Büchern, deutsch.
+- [Quick overview](https://www.udogroebner.com/en/ki/): the same in English.
+- [Sitemap](https://www.udogroebner.com/sitemap.xml)

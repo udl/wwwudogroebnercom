@@ -1,0 +1,23 @@
+{{- /* llms.txt (English): compact map of the site for language models and agents. */ -}}
+# Udo Gröbner
+
+> Author based in Passau, Germany. Writes soft thrillers and novellas: the Solomon
+> Boldt series with *Container Five* (set in Porto) and the novella *waldwellenreiten*.
+
+<!-- German site: https://www.udogroebner.com/ · English site: https://www.udogroebner.com/en/ -->
+
+## Books
+
+- [Container Five](https://www.udogroebner.com/en/container-five/): soft thriller by Udo Gröbner, book 1 of the Solomon Boldt series. Solomon Boldt at the port of Porto, a smuggling story and journalist Adriana Alves. English edition, paperback and Kindle; German edition *Container fünf* published 1 December 2026, ISBN 978-3-605-08396-8.
+- [waldwellenreiten](https://www.udogroebner.com/en/waldwellenreiten/): novella by Udo Gröbner (2018, audiobook 2022): Olympic champion Florian and innkeeper Oskar, between Atlanta and the Bavarian Forest, and the idea of a surf pool in a nature reserve.
+
+## Author
+
+- [Biography](https://www.udogroebner.com/en/udo/): Udo Gröbner, born 1981 in the Bavarian Forest, lives in Passau; he works as a software developer.
+- [All books](https://www.udogroebner.com/en/buch/): overview with newsletter.
+
+## Optional
+
+- [Quick overview](https://www.udogroebner.com/en/ki/): compact facts about the author and the books.
+- [Kurzübersicht (German)](https://www.udogroebner.com/ki/)
+- [Sitemap](https://www.udogroebner.com/sitemap.xml)

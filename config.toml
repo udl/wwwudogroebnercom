@@ -50,15 +50,29 @@ defaultContentLanguageInSubdir = false
   [markup.highlight]
     style = "monokai"
 
+# Machine-readable site map for language models: /llms.txt (layouts/index.llms.txt)
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[mediaTypes."text/plain"]
+  suffixes = ["txt"]
+
 [languages]
   [languages.de]
     label = "Deutsch"
     locale = "de-DE"
     weight = 1
+    [languages.de.outputs]
+      home = ["HTML", "RSS", "LLMS"]
   [languages.en]
     label = "English"
     locale = "en-US"
     weight = 2
+    [languages.en.outputs]
+      home = ["HTML", "RSS", "LLMS"]
     [languages.en.params]
       description = "Website of Udo Gröbner, author of the novels Container Five (Solomon Boldt series) and waldwellenreiten."
       homepage = "home"
