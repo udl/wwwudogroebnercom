@@ -17,7 +17,7 @@ defaultContentLanguageInSubdir = false
     footerText          = "© Udo Gröbner"
 
 # Metadata
-    description         = "Homepage von Udo Gröbner"            # Max 160 characters show in search results
+    description         = "Website von Udo Gröbner, Autor der Romane Container fünf (Solomon-Boldt-Reihe) und waldwellenreiten."            # Max 160 characters show in search results
     twitterCard         = "summary_large_image"         # Card value “summary”, “summary_large_image”, “app”, or “player”
     primaryImage        = "/preview.png"                     # Image that shows on Twitter cards and OpenGraph links
 
@@ -60,7 +60,7 @@ defaultContentLanguageInSubdir = false
     locale = "en-US"
     weight = 2
     [languages.en.params]
-      description = "Website of Udo Gröbner"
+      description = "Website of Udo Gröbner, author of the novels Container Five (Solomon Boldt series) and waldwellenreiten."
       homepage = "home"
       [[languages.en.params.mainMenu]]
         link = "/en/buch/"

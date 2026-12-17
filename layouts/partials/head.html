@@ -17,9 +17,15 @@
     <meta name="twitter:image" content="{{ .Site.Params.primaryImage | default "tn.png" | absURL }}">
     <meta name="twitter:title" property="og:title" itemprop="title name" content="{{ .Title | default .Site.Title }}">
     <meta name="twitter:description" property="og:description" itemprop="description" content="{{ .Description | default .Site.Params.description | default "Call me Sam, a theme for Hugo." }}">
-    <meta name="og:type" content="website">
-    <meta name="og:url" content="{{ .Permalink }}">
-    <meta name="og:image" itemprop="image primaryImageOfPage" content="{{.Site.Params.primaryImage | default "tn.png" | absURL}}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:site_name" content="{{ .Site.Title }}">
+    <meta property="og:locale" content="{{ replace .Site.Language.Locale "-" "_" }}">
+    {{ range .AllTranslations }}{{ if ne .Language.Lang $.Language.Lang }}
+    <meta property="og:locale:alternate" content="{{ replace .Site.Language.Locale "-" "_" }}">
+    {{ end }}{{ end }}
+    <meta property="og:image" itemprop="image primaryImageOfPage" content="{{ with .Resources.ByType "image" }}{{ (index . 0).Permalink }}{{ else }}{{ .Site.Params.primaryImage | default "tn.png" | absURL }}{{ end }}">
+    {{ partial "structured-data.html" . }}
     <!-- Characters max 60-->
     <title>{{.Title}}</title>
     <link rel="canonical" href="{{ .Permalink }}">

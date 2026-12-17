@@ -1,5 +1,24 @@
 ---
 title: "waldwellenreiten"
+subtitle: "Eine Erzählung"
+description: "Erzählung von Udo Gröbner: Olympiasieger Florian und Gastwirt Oskar, zwischen Atlanta und dem Bayerischen Wald – und der verrückten Idee eines Surfpools im Naturschutzgebiet."
+books:
+  - language: de
+    name: "waldwellenreiten"
+    format: Paperback
+    isbn: "9783752806854"
+    datePublished: "2018-07-01"
+    url: https://www.buch7.de/store/product_details/1034084141
+  - language: de
+    name: "waldwellenreiten"
+    format: EBook
+    isbn: "B07F92NL31"
+    url: https://www.amazon.de/dp/B07F92NL31
+  - language: de
+    name: "waldwellenreiten"
+    format: Audiobook
+    isbn: "B09Z6Q1GJL"
+    url: https://open.spotify.com/album/3MZQJjXEATRxCZsj36gdR7
 ---
 
 {{< flex >}}

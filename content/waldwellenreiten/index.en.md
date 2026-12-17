@@ -1,5 +1,24 @@
 ---
 title: "waldwellenreiten"
+subtitle: "A novella"
+description: "A novella by Udo Gröbner: Olympic champion Florian and innkeeper Oskar, between Atlanta and the Bavarian Forest – and the crazy idea of a surf pool in a nature reserve."
+books:
+  - language: de
+    name: "waldwellenreiten"
+    format: Paperback
+    isbn: "9783752806854"
+    datePublished: "2018-07-01"
+    url: https://www.buch7.de/store/product_details/1034084141
+  - language: de
+    name: "waldwellenreiten"
+    format: EBook
+    isbn: "B07F92NL31"
+    url: https://www.amazon.de/dp/B07F92NL31
+  - language: de
+    name: "waldwellenreiten"
+    format: Audiobook
+    isbn: "B09Z6Q1GJL"
+    url: https://open.spotify.com/album/3MZQJjXEATRxCZsj36gdR7
 ---
 
 {{< flex >}}

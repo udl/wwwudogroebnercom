@@ -98,6 +98,18 @@
                 href="https://www.udogroebner.com/en/udo/"
                 />
   </url><url>
+    <loc>https://www.udogroebner.com/en/ki/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="de-DE"
+                href="https://www.udogroebner.com/ki/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://www.udogroebner.com/en/ki/"
+                />
+  </url><url>
     <loc>https://www.udogroebner.com/en/waldwellenreiten/</loc>
     <xhtml:link
                 rel="alternate"

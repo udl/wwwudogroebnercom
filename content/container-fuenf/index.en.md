@@ -1,6 +1,27 @@
 ---
 title: "Container Five"
 slug: "container-five"
+subtitle: "A Porto thriller"
+description: "A soft thriller by Udo Gröbner: Solomon Boldt wanted to leave the docks of Porto behind for good. The first Solomon Boldt novel, now available in English."
+isbn: "B0HTVG2KGJ"
+series: "Solomon Boldt"
+books:
+  - language: en
+    name: "Container Five"
+    format: Paperback
+    isbn: "B0HTVG2KGJ"
+    url: https://www.amazon.com/dp/B0HTVG2KGJ
+  - language: en
+    name: "Container Five"
+    format: EBook
+    isbn: "B0HTKD38N9"
+    url: https://www.amazon.com/dp/B0HTKD38N9
+  - language: de
+    name: "Container fünf"
+    format: Paperback
+    isbn: "9783605083968"
+    datePublished: "2026-12-01"
+    url: https://www.buch7.de/produkt/container-fuenf-udo-groebner/1067484422?ean=9783605083968
 ---
 
 {{< flex >}}

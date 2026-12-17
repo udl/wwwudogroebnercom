@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{{ .Language.Locale }}">
+<head>
+<meta charset="utf-8">
+<title>{{ .Title }}</title>
+<meta name="description" content="{{ .Description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{ end }}
+</head>
+<body>
+{{/* Plain overview for crawlers, agents and language models; only used by the "ki" section. */}}
+{{ .Content }}
+</body>
+</html>

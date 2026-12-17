@@ -1,5 +1,21 @@
 ---
 title: "Container fünf"
+subtitle: "Ein Passauer Porto-Krimi"
+description: "Soft-Thriller von Udo Gröbner: Solomon Boldt wollte den Docks von Porto den Rücken kehren. Der erste Band der Solomon-Boldt-Reihe, seit 1. Dezember 2026 im Buchhandel."
+isbn: "9783605083968"
+series: "Solomon-Boldt"
+books:
+  - language: de
+    name: "Container fünf"
+    format: Paperback
+    isbn: "9783605083968"
+    datePublished: "2026-12-01"
+    url: https://www.buch7.de/produkt/container-fuenf-udo-groebner/1067484422?ean=9783605083968
+  - language: en
+    name: "Container Five"
+    format: Paperback
+    isbn: "B0HTVG2KGJ"
+    url: https://www.amazon.com/dp/B0HTVG2KGJ
 ---
 
 {{< flex >}}

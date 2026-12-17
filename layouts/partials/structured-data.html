@@ -1,0 +1,100 @@
+{{- /* Structured data (schema.org JSON-LD) so search engines and AI crawlers
+       can understand the site, the author and his books. */ -}}
+{{ $base := .Site.BaseURL | strings.TrimSuffix "/" }}
+{{ $siteDesc := cond (eq .Language.Lang "en") "Website of Udo Gröbner, author of the novels Container Five (Solomon Boldt series) and waldwellenreiten." "Website von Udo Gröbner, Autor der Romane Container fünf (Solomon-Boldt-Reihe) und waldwellenreiten." }}
+
+{{ $person := dict
+  "@type" "Person"
+  "@id" (printf "%s/#author" $base)
+  "name" "Udo Gröbner"
+  "url" (printf "%s/udo/" $base)
+  "jobTitle" "Autor und Softwareentwickler"
+  "address" (dict "@type" "PostalAddress" "addressLocality" "Passau" "addressCountry" "DE")
+  "knowsAbout" (slice "Romane" "Thriller" "Erzählungen" "Hörbücher" "Softwareentwicklung")
+}}
+
+{{ $website := dict
+  "@type" "WebSite"
+  "@id" (printf "%s/#website" $base)
+  "url" (printf "%s/" $base)
+  "name" "Udo Gröbner"
+  "description" $siteDesc
+  "inLanguage" (slice "de" "en")
+  "author" (dict "@id" (printf "%s/#author" $base))
+  "publisher" (dict "@id" (printf "%s/#author" $base))
+}}
+
+{{ $graph := slice $website $person }}
+
+{{ if .IsHome }}
+  {{ $graph = $graph | append (dict
+    "@type" "CollectionPage"
+    "@id" .Permalink
+    "url" .Permalink
+    "name" .Site.Title
+    "inLanguage" .Language.Lang
+    "about" (dict "@id" (printf "%s/#author" $base))
+  ) }}
+{{ end }}
+
+{{ if .Params.books }}
+  {{- $bookId := printf "%s#book" .Permalink -}}
+  {{ $aggregate := dict
+    "@type" "Book"
+    "@id" $bookId
+    "name" .Title
+    "url" .Permalink
+    "author" (dict "@id" (printf "%s/#author" $base))
+    "inLanguage" .Language.Lang
+    "description" .Description
+    "image" (index (.Resources.ByType "image") 0).Permalink
+  }}
+  {{ with .Params.subtitle }}{{ $aggregate = merge $aggregate (dict "alternativeHeadline" .) }}{{ end }}
+  {{ $editions := slice }}
+  {{ range .Params.books }}
+    {{ $edition := dict
+      "@type" "Book"
+      "name" .name
+      "bookFormat" (printf "https://schema.org/%s" .format)
+      "inLanguage" .language
+      "author" (dict "@id" (printf "%s/#author" $base))
+    }}
+    {{ with .isbn }}{{ $edition = merge $edition (dict "isbn" .) }}{{ end }}
+    {{ with .url }}{{ $edition = merge $edition (dict "url" .) }}{{ end }}
+    {{ with .datePublished }}{{ $edition = merge $edition (dict "datePublished" .) }}{{ end }}
+    {{ $editions = $editions | append $edition }}
+  {{ end }}
+
+  {{ $aggregate = merge $aggregate (dict "workExample" $editions) }}
+  {{ if gt (len $editions) 0 }}
+    {{ $first := index $editions 0 }}
+    {{ with $first.datePublished }}
+      {{ $aggregate = merge $aggregate (dict "datePublished" .) }}
+    {{ end }}
+  {{ end }}
+
+  {{ $graph = $graph | append $aggregate }}
+
+  {{ with .Params.series }}
+  {{ $graph = $graph | append (dict
+    "@type" "BookSeries"
+    "@id" (printf "%s#series-%s" $.Permalink $.Language.Lang)
+    "name" .
+    "author" (dict "@id" (printf "%s/#author" $base))
+  ) }}
+  {{ end }}
+
+  {{ $isEN := eq .Language.Lang "en" }}
+  {{ $booksURL := cond $isEN (printf "%s/en/buch/" $base) (printf "%s/buch/" $base) }}
+  {{ $graph = $graph | append (dict
+    "@type" "BreadcrumbList"
+    "itemListElement" (slice
+      (dict "@type" "ListItem" "position" 1 "name" (cond $isEN "Books" "Bücher") "item" $booksURL)
+      (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink)
+    )
+  ) }}
+{{ end }}
+
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify (dict "indent" "  ") | safeJS }}
+</script>
